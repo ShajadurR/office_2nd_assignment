@@ -1,0 +1,45 @@
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.csproj.AssemblyReference.cache
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.AssemblyInfoInputs.cache
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.AssemblyInfo.cs
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.csproj.CoreCompileInputs.cache
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\bin\Debug\net9.0\ProductManagementAPI.Infrastructure.deps.json
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\bin\Debug\net9.0\ProductManagementAPI.Infrastructure.dll
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\bin\Debug\net9.0\ProductManagementAPI.Infrastructure.pdb
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\bin\Debug\net9.0\ProductManagementAPI.Core.dll
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\bin\Debug\net9.0\ProductManagementAPI.Core.pdb
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductM.E1608A3B.Up2Date
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.dll
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\refint\ProductManagementAPI.Infrastructure.dll
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.pdb
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ref\ProductManagementAPI.Infrastructure.dll
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\bin\Debug\net9.0\ProductManagementAPI.Infrastructure.deps.json
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\bin\Debug\net9.0\ProductManagementAPI.Infrastructure.dll
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\bin\Debug\net9.0\ProductManagementAPI.Infrastructure.pdb
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\bin\Debug\net9.0\ProductManagementAPI.Core.dll
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\bin\Debug\net9.0\ProductManagementAPI.Core.pdb
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.AssemblyInfo.cs
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductM.E1608A3B.Up2Date
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.dll
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\refint\ProductManagementAPI.Infrastructure.dll
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.pdb
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ref\ProductManagementAPI.Infrastructure.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Infrastructure\bin\Debug\net9.0\ProductManagementAPI.Infrastructure.deps.json
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Infrastructure\bin\Debug\net9.0\ProductManagementAPI.Infrastructure.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Infrastructure\bin\Debug\net9.0\ProductManagementAPI.Infrastructure.pdb
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Infrastructure\bin\Debug\net9.0\ProductManagementAPI.Core.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Infrastructure\bin\Debug\net9.0\ProductManagementAPI.Core.pdb
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.AssemblyInfo.cs
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductM.E1608A3B.Up2Date
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\refint\ProductManagementAPI.Infrastructure.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ProductManagementAPI.Infrastructure.pdb
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Infrastructure\obj\Debug\net9.0\ref\ProductManagementAPI.Infrastructure.dll

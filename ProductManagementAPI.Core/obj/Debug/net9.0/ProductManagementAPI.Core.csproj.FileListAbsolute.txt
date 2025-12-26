@@ -1,0 +1,36 @@
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Core\bin\Debug\net9.0\ProductManagementAPI.Core.deps.json
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Core\bin\Debug\net9.0\ProductManagementAPI.Core.dll
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Core\bin\Debug\net9.0\ProductManagementAPI.Core.pdb
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.csproj.AssemblyReference.cache
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.AssemblyInfoInputs.cache
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.AssemblyInfo.cs
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.csproj.CoreCompileInputs.cache
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.dll
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\refint\ProductManagementAPI.Core.dll
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.pdb
+E:\OneDriveShajadur\OneDrive\Desktop\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ref\ProductManagementAPI.Core.dll
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Core\bin\Debug\net9.0\ProductManagementAPI.Core.deps.json
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Core\bin\Debug\net9.0\ProductManagementAPI.Core.dll
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Core\bin\Debug\net9.0\ProductManagementAPI.Core.pdb
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.csproj.AssemblyReference.cache
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.AssemblyInfoInputs.cache
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.AssemblyInfo.cs
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.csproj.CoreCompileInputs.cache
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.dll
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\refint\ProductManagementAPI.Core.dll
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.pdb
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ref\ProductManagementAPI.Core.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Core\bin\Debug\net9.0\ProductManagementAPI.Core.deps.json
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Core\bin\Debug\net9.0\ProductManagementAPI.Core.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Core\bin\Debug\net9.0\ProductManagementAPI.Core.pdb
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.csproj.AssemblyReference.cache
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.AssemblyInfoInputs.cache
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.AssemblyInfo.cs
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.csproj.CoreCompileInputs.cache
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\refint\ProductManagementAPI.Core.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ProductManagementAPI.Core.pdb
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Core\obj\Debug\net9.0\ref\ProductManagementAPI.Core.dll

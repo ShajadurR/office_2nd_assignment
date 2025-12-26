@@ -1,0 +1,30 @@
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Application\bin\Release\net9.0\ProductManagementAPI.Application.deps.json
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Application\bin\Release\net9.0\ProductManagementAPI.Application.dll
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Application\bin\Release\net9.0\ProductManagementAPI.Application.pdb
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Application\bin\Release\net9.0\ProductManagementAPI.Core.dll
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Application\bin\Release\net9.0\ProductManagementAPI.Core.pdb
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\ProductManagementAPI.Application.csproj.AssemblyReference.cache
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\ProductManagementAPI.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\ProductManagementAPI.Application.AssemblyInfoInputs.cache
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\ProductManagementAPI.Application.AssemblyInfo.cs
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\ProductManagementAPI.Application.csproj.CoreCompileInputs.cache
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\ProductM.8B40DF11.Up2Date
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\ProductManagementAPI.Application.dll
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\refint\ProductManagementAPI.Application.dll
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\ProductManagementAPI.Application.pdb
+C:\Users\Usr\Desktop\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\ref\ProductManagementAPI.Application.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Application\bin\Release\net9.0\ProductManagementAPI.Application.deps.json
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Application\bin\Release\net9.0\ProductManagementAPI.Application.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Application\bin\Release\net9.0\ProductManagementAPI.Application.pdb
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Application\bin\Release\net9.0\ProductManagementAPI.Core.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Application\bin\Release\net9.0\ProductManagementAPI.Core.pdb
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\ProductManagementAPI.Application.csproj.AssemblyReference.cache
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\ProductManagementAPI.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\ProductManagementAPI.Application.AssemblyInfoInputs.cache
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\ProductManagementAPI.Application.AssemblyInfo.cs
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\ProductManagementAPI.Application.csproj.CoreCompileInputs.cache
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\ProductM.8B40DF11.Up2Date
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\ProductManagementAPI.Application.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\refint\ProductManagementAPI.Application.dll
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\ProductManagementAPI.Application.pdb
+C:\Users\Md. Yousuf Mansur\Downloads\Final_Assignment\ProductManagementAPI.Application\obj\Release\net9.0\ref\ProductManagementAPI.Application.dll
